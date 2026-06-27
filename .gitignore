@@ -1,0 +1,27 @@
+# Editor and workspace files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Local environment files
+.env
+.env.*
+
+# Build and cache folders
+dist/
+build/
+coverage/
+tmp/
+temp/
