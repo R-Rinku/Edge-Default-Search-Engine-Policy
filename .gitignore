@@ -25,3 +25,6 @@ build/
 coverage/
 tmp/
 temp/
+
+# Local agent notes
+agent.md

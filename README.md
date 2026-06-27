@@ -27,7 +27,6 @@ The layout is designed for clean internal distribution, predictable naming, and 
   intune-configuration.md
 
 README.md
-agent.md
 ```
 
 ## Hosting the XML Files
